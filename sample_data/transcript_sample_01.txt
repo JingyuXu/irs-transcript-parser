@@ -1,0 +1,84 @@
+SIMULATED DATA ONLY - fictional names, amounts, and dates.
+Format modeled on an IRS Wage & Income transcript "Proceeds From Transactions" section.
+Do not replace these values with real taxpayer data in a public repository.
+
+Proceeds From Transactions
+
+Applicable Check Box on Form 8949:          Short term transaction for which
+                                             the cost or other basis is being
+                                             reported to the IRS
+Description:                                 ACME ROBOTICS INC
+Date Acquired:                               00-00-0000
+Date Sold or Disposed:                       09-20-2024
+Proceeds:                                    $1,250.00
+Cost or Basis:                               $1,400.00
+Wash Sale Loss Disallowed:                   $50.00
+Type of Gain or Loss Code:                   Short-term
+Noncovered Security Indicator:               Not checked
+Proceeds:                                    Net
+Loss Not Allowed Indicator:                  Not checked
+Proceeds from:
+
+
+Proceeds From Transactions
+
+Applicable Check Box on Form 8949:          Short term transaction for which
+                                             the cost or other basis is being
+                                             reported to the IRS
+Description:                                 SMITH S GROCERY
+Date Acquired:                               02-03-2024
+Date Sold or Disposed:                       02-10-2024
+Proceeds:                                    $640.00
+Cost or Basis:                               $690.00
+Type of Gain or Loss Code:                   Short-term
+Noncovered Security Indicator:               Not checked
+Proceeds:                                    Net
+Loss Not Allowed Indicator:                  Not checked
+Proceeds from:
+
+
+Proceeds From Transactions
+
+Applicable Check Box on Form 8949:          Long term transaction for which
+                                             the cost or other basis is being
+                                             reported to the IRS
+Description:                                 BLUE RIVER SOFTWARE INC
+Date Acquired:                               01-05-2022
+Date Sold or Disposed:                       12-01-2024
+Proceeds:                                    $2,000.00
+Cost or Basis:                               $1,500.00
+Type of Gain or Loss Code:                   Long-term
+Noncovered Security Indicator:               Not checked
+
+                                             Page 3/5
+______________________________________________________________________________
+
+Proceeds:                                    Net
+Loss Not Allowed Indicator:                  Not checked
+Proceeds from:
+
+
+Proceeds From Transactions
+
+Applicable Check Box on Form 8949:          Long term transaction for which
+                                             the cost or other basis is not
+                                             being reported to the IRS
+Description:                                 NORTHWIND ENERGY CORP
+Date Acquired:                               00-00-0000
+Date Sold or Disposed:                       06-10-2024
+Proceeds:                                    $3,800.00
+Cost or Basis:
+Type of Gain or Loss Code:                   Long-term
+Noncovered Security Indicator:               Checked
+Proceeds:                                    Gross
+Loss Not Allowed Indicator:                  Not checked
+Proceeds from:
+
+
+Gambling Winnings
+
+Payer Name:                                  FICTIONAL STAR CASINO
+Date Won:                                    07-04-2024
+Reportable Winnings:                         $1,200.00
+Federal Income Tax Withheld:                 $288.00
+Type of Wager:                               Slot machine
