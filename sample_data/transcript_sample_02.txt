@@ -1,0 +1,54 @@
+SIMULATED DATA ONLY - fictional names, amounts, and dates.
+Format modeled on an IRS Wage & Income transcript "Proceeds From Transactions" section.
+Do not replace these values with real taxpayer data in a public repository.
+
+Proceeds From Transactions
+
+Applicable Check Box on Form 8949:          Short term transaction for which
+                                             the cost or other basis is being
+                                             reported to the IRS
+Description:                                 DELTA CLOUD SYSTEMS
+Date Acquired:                               04-01-2024
+Date Sold or Disposed:                       11-15-2024
+Proceeds:                                    $5,600.00
+Cost or Basis:                               $4,900.00
+Type of Gain or Loss Code:                   Short-term
+Noncovered Security Indicator:               Not checked
+Proceeds:                                    Net
+Loss Not Allowed Indicator:                  Not checked
+Proceeds from:
+
+
+Proceeds From Transactions
+
+Applicable Check Box on Form 8949:          Short term transaction for which
+                                             the cost or other basis is being
+                                             reported to the IRS
+Description:                                 DELTA CLOUD SYSTEMS
+Date Acquired:                               04-01-2024
+Date Sold or Disposed:                       11-15-2024
+Proceeds:                                    $5,600.00
+Cost or Basis:                               $4,900.00
+Type of Gain or Loss Code:                   Short-term
+Noncovered Security Indicator:               Not checked
+Proceeds:                                    Net
+Loss Not Allowed Indicator:                  Not checked
+Proceeds from:
+
+
+Proceeds From Transactions
+
+Applicable Check Box on Form 8949:          Long term transaction for which
+                                             the cost or other basis is being
+                                             reported to the IRS
+Description:                                 HARBOR VIEW REIT
+Date Acquired:                               08-20-2020
+Date Sold or Disposed:                       03-05-2024
+Proceeds:                                    $9,250.00
+Cost or Basis:                               $7,800.00
+Wash Sale Loss Disallowed:                   $125.00
+Type of Gain or Loss Code:                   Long-term
+Noncovered Security Indicator:               Not checked
+Proceeds:                                    Gross
+Loss Not Allowed Indicator:                  Not checked
+Proceeds from:

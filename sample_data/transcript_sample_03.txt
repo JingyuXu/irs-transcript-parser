@@ -1,0 +1,19 @@
+SIMULATED DATA ONLY - fictional names, amounts, and dates.
+Format modeled on an IRS Wage & Income transcript "Proceeds From Transactions" section.
+Do not replace these values with real taxpayer data in a public repository.
+
+Proceeds From Transactions
+
+Applicable Check Box on Form 8949:          Short term transaction for which
+                                             the cost or other basis is not
+                                             being reported to the IRS
+Description:                                 OLD MILL TEXTILES
+Date Acquired:                               VARIOUS
+Date Sold or Disposed:                       07-19-2024
+Proceeds:                                    $410.00
+Cost or Basis:
+Type of Gain or Loss Code:                   Short-term
+Noncovered Security Indicator:               Checked
+Proceeds:                                    Net
+Loss Not Allowed Indicator:                  Checked
+Proceeds from:
