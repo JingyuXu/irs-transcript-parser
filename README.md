@@ -71,7 +71,7 @@ The proposed workbook contains four worksheets:
 
 ```mermaid
 flowchart TD
-    A[IRS W&I Transcript PDF] --> B[PDF Text Extraction]
+    A["IRS W&I Transcript PDF"] --> B[PDF Text Extraction]
     B --> C[Tax Form Identification]
     C --> D[Field Extraction and Parsing]
     D --> E[Data Cleaning and Validation]
